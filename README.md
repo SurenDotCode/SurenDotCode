@@ -22,9 +22,7 @@
   <a href="https://github.com/SurenDotCode/Brand-New-Frame"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=surendotcode&amp;skin=blueprint-cad&amp;i=2&amp;r=Brand-New-Frame&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=surendotcode&amp;skin=blueprint-cad&amp;i=2&amp;r=Brand-New-Frame&amp;mode=light" alt="Brand-New-Frame" width="49%"></picture></a>&nbsp;<a href="https://github.com/SurenDotCode/ClipDev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=surendotcode&amp;skin=blueprint-cad&amp;i=3&amp;r=ClipDev&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=surendotcode&amp;skin=blueprint-cad&amp;i=3&amp;r=ClipDev&amp;mode=light" alt="ClipDev" width="49%"></picture></a>
 </p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=surendotcode&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=surendotcode&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
+
 
 
 
