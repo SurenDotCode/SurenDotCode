@@ -1,6 +1,6 @@
 <p>
   <a href="https://github.com/surendotcode">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=surendotcode&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F254272525%3Fu%3Dcdc461190925506a5f5e7c4ac0a0cc7a84d23e30%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=surendotcode&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F254272525%3Fu%3Dcdc461190925506a5f5e7c4ac0a0cc7a84d23e30%26v%3D4&amp;mode=light" alt="surendotcode — Architectural Blueprint CAD" width="100%"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=surendotcode&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F254272525%3Fu%3Dcdc461190925506a5f5e7c4ac0a0cc7a84d23e30%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=surendotcode&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F254272525%3Fu%3Dcdc461190925506a5f5e7c4ac0a0cc7a84d23e30%26v%3D4&amp;mode=light" alt="SurenDotCode — Architectural Blueprint CAD" width="100%"></picture>
   </a>
 </p>
 
